@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-sustainability",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-03-16T13:59:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://matthey.com/sustainability/nature-and-circularity",
+    "originPage": "sustainability nature and circularity page",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "hero",
+    "imagePattern": "background-overlay"
+  },
+  "contentPattern": {
+    "structure": "background-image + heading + subtitle",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "sustainability pages with background image heroes",
+      "corporate pages with dark gradient overlay",
+      "topic landing pages with h1 and subtitle"
+    ],
+    "notSuitableFor": [
+      "light background heroes",
+      "heroes with CTA buttons",
+      "heroes with side-by-side image layout"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/sustainability/nature-and-circularity"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-16T13:59:00.000Z"
+  }
+}

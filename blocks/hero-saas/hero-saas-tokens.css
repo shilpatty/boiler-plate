@@ -1,0 +1,77 @@
+/* blocks/hero-saas/hero-saas-tokens.css */
+
+/* All values extracted from hero-saas-measurements.txt */
+
+/* Container-level tokens (section is a parent, not a child of the block) */
+.hero-saas-container {
+  --hero-saas-background: #0F1115;
+}
+
+.hero-saas {
+  /* ===== LAYOUT & DIMENSIONS ===== */
+  --hero-saas-max-width: 1200px;
+  --hero-saas-padding-block: 80px;
+  --hero-saas-padding-inline: 24px;
+  --hero-saas-gap: 48px;
+
+  /* ===== COLORS ===== */
+  --hero-saas-background: #0F1115;
+  --hero-saas-heading-color: #FFF;
+  --hero-saas-body-color: #A0A0A8;
+  --hero-saas-eyebrow-color: #2BBD7E;
+  --hero-saas-accent: #2BBD7E;
+
+  /* ===== BUTTONS LAYOUT ===== */
+  --hero-saas-button-gap: 16px;
+
+  /* ===== PRIMARY BUTTON ===== */
+  --hero-saas-button-primary-bg: #2BBD7E;
+  --hero-saas-button-primary-color: #0F1115;
+  --hero-saas-button-primary-border: transparent;
+  --hero-saas-button-border-radius: 8px;
+  --hero-saas-button-padding-y: 14px;
+  --hero-saas-button-padding-x: 28px;
+  --hero-saas-button-font-size: 16px;
+  --hero-saas-button-font-weight: 600;
+  --hero-saas-button-font-style: normal;
+  --hero-saas-button-letter-spacing: 0;
+  --hero-saas-button-text-transform: none;
+
+  /* ===== SECONDARY BUTTON ===== */
+  --hero-saas-button-secondary-bg: transparent;
+  --hero-saas-button-secondary-color: #FFF;
+  --hero-saas-button-secondary-border: rgb(255 255 255 / 30%);
+
+  /* ===== TYPOGRAPHY - EYEBROW ===== */
+  --hero-saas-eyebrow-font-size: 14px;
+  --hero-saas-eyebrow-font-weight: 500;
+  --hero-saas-eyebrow-letter-spacing: 0.05em;
+  --hero-saas-eyebrow-margin-bottom: 16px;
+
+  /* ===== TYPOGRAPHY - HEADING ===== */
+  --hero-saas-heading-font-family: system-ui, sans-serif;
+  --hero-saas-heading-font-size: 52px;
+  --hero-saas-heading-font-weight: 700;
+  --hero-saas-heading-font-style: normal;
+  --hero-saas-heading-line-height: 1.15;
+  --hero-saas-heading-letter-spacing: -0.02em;
+  --hero-saas-heading-text-transform: none;
+  --hero-saas-heading-margin-bottom: 24px;
+
+  /* ===== TYPOGRAPHY - BODY ===== */
+  --hero-saas-body-font-family: system-ui, sans-serif;
+  --hero-saas-body-font-size: 18px;
+  --hero-saas-body-font-weight: 400;
+  --hero-saas-body-font-style: normal;
+  --hero-saas-body-line-height: 1.6;
+  --hero-saas-body-letter-spacing: 0;
+  --hero-saas-body-margin-bottom: 32px;
+
+  /* ===== IMAGE ===== */
+  --hero-saas-image-border-radius: 12px;
+  --hero-saas-image-shadow: 0 8px 32px rgb(0 0 0 / 30%);
+
+  /* ===== TRANSITIONS ===== */
+  --hero-saas-transition-duration: 200ms;
+  --hero-saas-transition-timing: ease;
+}

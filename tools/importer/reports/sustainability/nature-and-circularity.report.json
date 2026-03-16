@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "http://localhost:8787/sustainability/nature-and-circularity",
+  "path": "sustainability/nature-and-circularity",
+  "timestamp": "2026-03-16T14:20:30.991Z",
+  "title": "Planet: protecting nature and advancing the circular economy | Johnson Matthey",
+  "template": "sustainability-page",
+  "blocks": [
+    "hero-sustainability",
+    "columns-stats",
+    "accordion-environmental",
+    "columns-content"
+  ]
+}

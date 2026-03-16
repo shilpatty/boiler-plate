@@ -1,0 +1,74 @@
+hero-mastermind – Figma Measurements
+======================================
+Source: Figma file ZcJekxNbBWXkaFZclAI3lx, node 4047:1040
+Design: "Alliatus – Mastermind Landing Page Template"
+
+FRAME
+  Width: 1360px
+  Height: 800px
+  Background: #FFDD81 (warm golden yellow)
+  Border-radius: 40px
+
+LAYOUT (two-column, text left / image right)
+  Left padding: 73px
+  Top padding: ~120px
+  Bottom padding: ~70px
+  Text column max-width: ~648px
+  Image column width: 564px
+  Gap text-to-image: ~78px (726 - 648)
+
+HEADING
+  Font: Playfair Display
+  Weight: 700 (bold)
+  Size: 64px
+  Line-height: 85px (≈1.33)
+  Color: #303030
+  Margin-bottom to body: 40px
+  Note: "Level Up" portion appears bold-italic in design
+
+BODY TEXT
+  Font: Work Sans
+  Weight: 400 (normal)
+  Size: 22px
+  Line-height: 30px (≈1.36)
+  Color: #303030
+  Margin-bottom to buttons: 100px
+
+BUTTONS
+  Gap between buttons: 20px (452 - 248 - 184 = 20)
+  Border-radius: 12px
+  Padding: 18px 40px
+  Font: Work Sans
+  Font-size: 20px
+  Line-height: 23px
+  Height: 60px
+
+  Primary (Apply Now):
+    Width: 184px
+    Background: #303030
+    Text color: #FFFFFF
+    Border: none
+
+  Secondary (Learn How It Works):
+    Width: 273px
+    Background: transparent
+    Text color: #303030
+    Border: 1px solid #303030
+
+RATING TEXT
+  Font: Work Sans
+  Weight: 400
+  Size: 16px
+  Line-height: 19px
+  Color: #303030
+  Margin-top from buttons: 25px
+
+IMAGE GROUP
+  Position: right column
+  Width: 564px
+  Height: 668px
+  Main image border-radius: 50px
+  Decorative outer strokes: 60px radius, 1px border
+  Stroke colors: #111111 (outer), #303030 (inner)
+  Floating tags: pill shape (100px radius), white bg, #303030 border
+  Tag font: Work Sans, 18px, #303030

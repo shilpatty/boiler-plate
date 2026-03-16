@@ -1,0 +1,40 @@
+{
+  "variantName": "hero-saas",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-03-13T17:00:00.000Z",
+  "sourceContext": {
+    "source": "figma-screenshot",
+    "figmaUrl": "https://www.figma.com/site/uUO7rQmMnJXsNTN6AKLtGs/Modern--Clean-SaaS-Company--Community-",
+    "note": "Extracted from user-provided screenshot (Figma API inaccessible)"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "eyebrow + heading + body + 2 CTAs + side-by-side image",
+    "buttonCount": 2,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "hero sections",
+      "dark backgrounds",
+      "SaaS landing pages",
+      "product showcases with side-by-side layout"
+    ],
+    "notSuitableFor": [
+      "text-only pages",
+      "light background hero sections",
+      "background-image overlay heroes"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["hero-saas-demo"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-13T17:01:00.000Z"
+  }
+}

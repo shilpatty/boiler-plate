@@ -1,0 +1,166 @@
+/* Import component-specific tokens */
+@import url('./hero-mastermind-tokens.css');
+
+/* Full-width warm background on container */
+.hero-mastermind-container {
+  background-color: var(--hero-mastermind-background);
+  border-radius: var(--hero-mastermind-border-radius);
+}
+
+.hero-mastermind-container .hero-mastermind-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+/* Block layout */
+.hero-mastermind {
+  max-width: var(--hero-mastermind-max-width);
+  margin: 0 auto;
+  padding: var(--hero-mastermind-padding-block) var(--hero-mastermind-padding-inline);
+}
+
+/* Two-column content container */
+.hero-mastermind .hero-mastermind-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--hero-mastermind-gap);
+  align-items: center;
+}
+
+@media (width >= 900px) {
+  .hero-mastermind .hero-mastermind-content {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Text column */
+.hero-mastermind .hero-mastermind-text {
+  flex: 1;
+}
+
+/* Headings */
+.hero-mastermind h1,
+.hero-mastermind h2,
+.hero-mastermind h3,
+.hero-mastermind h4,
+.hero-mastermind h5,
+.hero-mastermind h6 {
+  color: var(--hero-mastermind-heading-color);
+  font-family: var(--hero-mastermind-heading-font-family);
+  font-size: var(--hero-mastermind-heading-font-size);
+  font-weight: var(--hero-mastermind-heading-font-weight);
+  font-style: var(--hero-mastermind-heading-font-style);
+  line-height: var(--hero-mastermind-heading-line-height);
+  letter-spacing: var(--hero-mastermind-heading-letter-spacing);
+  margin: 0 0 var(--hero-mastermind-heading-margin-bottom);
+}
+
+/* Heading italic emphasis */
+.hero-mastermind h1 em,
+.hero-mastermind h2 em,
+.hero-mastermind h3 em {
+  font-style: var(--hero-mastermind-heading-em-font-style);
+}
+
+/* Body text */
+.hero-mastermind p {
+  color: var(--hero-mastermind-body-color);
+  font-family: var(--hero-mastermind-body-font-family);
+  font-size: var(--hero-mastermind-body-font-size);
+  font-weight: var(--hero-mastermind-body-font-weight);
+  line-height: var(--hero-mastermind-body-line-height);
+  margin: 0 0 var(--hero-mastermind-body-margin-bottom);
+}
+
+/* Rating line */
+.hero-mastermind .hero-mastermind-rating {
+  font-size: var(--hero-mastermind-rating-font-size);
+  line-height: var(--hero-mastermind-rating-line-height);
+  color: var(--hero-mastermind-rating-color);
+  margin: var(--hero-mastermind-rating-margin-top) 0 0;
+}
+
+/* Button wrappers */
+.hero-mastermind .button-wrapper {
+  margin: 0;
+}
+
+/* Button group */
+.hero-mastermind .hero-mastermind-buttons {
+  display: flex;
+  gap: var(--hero-mastermind-button-gap);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Shared button styles */
+.hero-mastermind .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--hero-mastermind-button-border-radius);
+  padding: var(--hero-mastermind-button-padding-y) var(--hero-mastermind-button-padding-x);
+  font-family: var(--hero-mastermind-button-font-family);
+  font-size: var(--hero-mastermind-button-font-size);
+  font-weight: var(--hero-mastermind-button-font-weight);
+  line-height: var(--hero-mastermind-button-line-height);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--hero-mastermind-transition-duration) var(--hero-mastermind-transition-timing);
+}
+
+/* Primary button */
+.hero-mastermind .button.primary {
+  background-color: var(--hero-mastermind-button-primary-bg);
+  color: var(--hero-mastermind-button-primary-color);
+  border: 1px solid var(--hero-mastermind-button-primary-border);
+}
+
+/* Secondary button */
+.hero-mastermind .button.secondary {
+  background-color: var(--hero-mastermind-button-secondary-bg);
+  color: var(--hero-mastermind-button-secondary-color);
+  border: 1px solid var(--hero-mastermind-button-secondary-border);
+}
+
+/* Image column */
+.hero-mastermind .hero-mastermind-image {
+  flex: 1;
+  position: relative;
+}
+
+.hero-mastermind .hero-mastermind-image picture {
+  display: block;
+  position: relative;
+}
+
+.hero-mastermind .hero-mastermind-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--hero-mastermind-image-border-radius);
+}
+
+/* Decorative double-border effect around image */
+.hero-mastermind .hero-mastermind-image picture::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--hero-mastermind-image-outline-offset));
+  border: 1px solid var(--hero-mastermind-image-outline-color);
+  border-radius: var(--hero-mastermind-image-outline-radius);
+  pointer-events: none;
+}
+
+/* Mobile adjustments */
+@media (width <= 899px) {
+  .hero-mastermind h1,
+  .hero-mastermind h2,
+  .hero-mastermind h3 {
+    font-size: calc(var(--hero-mastermind-heading-font-size) * 0.6);
+  }
+
+  .hero-mastermind p {
+    font-size: calc(var(--hero-mastermind-body-font-size) * 0.85);
+  }
+}

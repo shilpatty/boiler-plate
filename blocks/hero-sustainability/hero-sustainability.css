@@ -1,0 +1,107 @@
+.hero-sustainability-container .hero-sustainability-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-sustainability {
+  position: relative;
+  padding: 64px 24px;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Image row - absolute positioned behind text */
+.hero-sustainability > div:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* Text row - positioned above image */
+.hero-sustainability > div:nth-child(2) {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-sustainability > div:first-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 30%);
+}
+
+.hero-sustainability > div:first-child div {
+  height: 100%;
+}
+
+.hero-sustainability picture {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+.hero-sustainability img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hero-sustainability h1,
+.hero-sustainability h2,
+.hero-sustainability h3,
+.hero-sustainability h4,
+.hero-sustainability h5,
+.hero-sustainability h6,
+.hero-sustainability p {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--background-color);
+}
+
+.hero-sustainability h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero-sustainability > div:nth-child(2) p {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.hero-sustainability.no-image * {
+  color: var(--text-color);
+}
+
+.hero-sustainability.no-image > div:first-child::after {
+  display: none;
+}
+
+@media (width >= 600px) {
+  .hero-sustainability h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (width >= 900px) {
+  .hero-sustainability {
+    padding: 80px 32px;
+    min-height: 400px;
+  }
+
+  .hero-sustainability h1 {
+    font-size: 3rem;
+  }
+
+  .hero-sustainability > div:nth-child(2) p {
+    font-size: 1.25rem;
+  }
+}

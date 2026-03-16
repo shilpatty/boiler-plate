@@ -1,0 +1,39 @@
+{
+  "variantName": "accordion-environmental",
+  "baseBlock": "accordion",
+  "version": "1.0.0",
+  "created": "2026-03-16T13:59:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://matthey.com/sustainability/nature-and-circularity",
+    "originPage": "sustainability nature and circularity page",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "informational",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "title + content pairs with CTA links",
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "environmental topic sections",
+      "informational expandable content",
+      "sustainability policy details"
+    ],
+    "notSuitableFor": [
+      "FAQ-style question and answer sections",
+      "image-heavy accordion content",
+      "navigation menus"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/sustainability/nature-and-circularity"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-16T13:59:00.000Z"
+  }
+}

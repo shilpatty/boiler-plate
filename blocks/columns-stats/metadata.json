@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-stats",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-03-16T13:59:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://matthey.com/sustainability/nature-and-circularity",
+    "originPage": "sustainability nature and circularity page",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "compact",
+    "purpose": "stats",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "3 columns with label + bold metric + description",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "statistic/metric display sections",
+      "3-column target or KPI cards",
+      "dark background stat panels"
+    ],
+    "notSuitableFor": [
+      "image-heavy column layouts",
+      "text article columns",
+      "light background content sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/sustainability/nature-and-circularity"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-16T13:59:00.000Z"
+  }
+}

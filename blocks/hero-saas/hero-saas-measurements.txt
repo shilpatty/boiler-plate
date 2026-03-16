@@ -1,0 +1,74 @@
+VISUAL MEASUREMENT CHECKLIST FOR hero-saas
+================================================
+Extracted from Figma screenshot (no API access)
+Date: 2026-03-13
+
+LAYOUT & DIMENSIONS
+☑ Container width: 100% full-width (source: screenshot - spans full viewport)
+☑ Container max-width: 1200px inner content (source: screenshot - content area)
+☑ Container height: auto (source: screenshot - varies with content)
+☑ Container padding: top 80px right 24px bottom 80px left 24px (source: visual estimate)
+☑ Grid/Flex layout: 2 columns on desktop, stacked on mobile (source: screenshot responsive views)
+☑ Grid gap: 48px between columns (source: visual estimate)
+☑ Column 1 width: 50% (source: screenshot - text takes left half)
+☑ Column 2 width: 50% (source: screenshot - image takes right half)
+
+SPACING (EXACT PIXELS)
+☑ Section padding: 80px 24px (source: visual estimate from screenshot)
+☑ Eyebrow margin-bottom: 16px (source: visual estimate)
+☑ Heading margin-bottom: 24px (source: visual estimate)
+☑ Body margin-bottom: 32px (source: visual estimate)
+☑ Button gap: 16px between buttons (source: visual estimate)
+☑ Image border-radius: 12px (source: screenshot - visible rounded corners)
+
+COLORS (EXACT HEX + OPACITY)
+☑ Background color: #0F1115 (opacity: 100%) (source: screenshot - very dark charcoal)
+☑ Primary text color: #FFFFFF (source: screenshot - heading is white)
+☑ Secondary text color: #A0A0A8 (source: screenshot - body text is light gray)
+☑ Eyebrow text color: #2BBD7E (source: screenshot - green/teal text)
+☑ Primary button background: #2BBD7E (source: screenshot - green filled button)
+☑ Primary button text: #0F1115 (source: screenshot - dark text on green button)
+☑ Secondary button background: transparent (source: screenshot - outlined button)
+☑ Secondary button border: #FFFFFF (opacity: 30%) (source: screenshot - subtle white border)
+☑ Secondary button text: #FFFFFF (source: screenshot - white text)
+☑ Hover background: none specified (source: screenshot - static)
+
+TYPOGRAPHY (ALL PROPERTIES)
+☑ Eyebrow font-family: system-ui, sans-serif (source: screenshot - clean sans-serif)
+☑ Eyebrow font-size: 14px (source: visual estimate)
+☑ Eyebrow font-weight: 500 (source: visual estimate - medium weight)
+☑ Eyebrow letter-spacing: 0.05em (source: visual estimate)
+☑ Heading font-family: system-ui, sans-serif (source: screenshot)
+☑ Heading font-size: 52px (source: visual estimate - large desktop heading)
+☑ Heading font-weight: 700 (source: screenshot - bold)
+☑ Heading line-height: 1.15 (source: visual estimate - tight)
+☑ Heading letter-spacing: -0.02em (source: visual estimate - slight negative tracking)
+☑ Heading text-transform: none (source: screenshot - sentence case)
+☑ Heading font-style: normal (source: screenshot - not italic)
+☑ Body font-family: system-ui, sans-serif (source: screenshot)
+☑ Body font-size: 18px (source: visual estimate)
+☑ Body font-weight: 400 (source: screenshot - regular)
+☑ Body line-height: 1.6 (source: visual estimate)
+☑ Body letter-spacing: 0 (source: visual estimate)
+☑ Body font-style: normal (source: screenshot - not italic)
+☑ Button font-size: 16px (source: visual estimate)
+☑ Button font-weight: 600 (source: visual estimate - semibold)
+☑ Button letter-spacing: 0 (source: visual estimate)
+
+BORDERS & RADIUS
+☑ Container border: none (source: screenshot - no visible border)
+☑ Primary button border-radius: 8px (source: screenshot - slightly rounded)
+☑ Secondary button border-radius: 8px (source: screenshot - matches primary)
+☑ Secondary button border-width: 1px (source: visual estimate)
+☑ Image border-radius: 12px (source: screenshot - visible rounded corners)
+☑ Image shadow: 0 8px 32px rgba(0, 0, 0, 0.3) (source: visual estimate - subtle shadow)
+
+SHADOWS
+☑ Box-shadow on image: 0 8px 32px rgba(0,0,0,0.3) (source: screenshot - subtle depth)
+☑ No shadow on buttons: none (source: screenshot)
+
+EFFECTS & TRANSITIONS
+☑ Hover transform: none specified (source: screenshot is static)
+☑ Transition duration: 200ms (source: standard interaction)
+☑ Transition timing: ease (source: standard)
+☑ Opacity changes: none (source: screenshot is static)

@@ -1,0 +1,83 @@
+/* blocks/hero-mastermind/hero-mastermind-tokens.css */
+
+/* All values extracted from Figma: ZcJekxNbBWXkaFZclAI3lx node 4047:1040 */
+
+/* stylelint-disable-next-line function-url-scheme-disallowed-list */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Work+Sans:wght@400;600&display=swap');
+
+/* Container-level tokens (section wrapper, parent of the block) */
+.hero-mastermind-container {
+  --hero-mastermind-background: #ffdd81;
+  --hero-mastermind-border-radius: 40px;
+}
+
+.hero-mastermind {
+  /* ===== LAYOUT & DIMENSIONS ===== */
+  --hero-mastermind-max-width: 1200px;
+  --hero-mastermind-padding-block: 80px;
+  --hero-mastermind-padding-inline: 72px;
+  --hero-mastermind-gap: 80px;
+
+  /* ===== COLORS ===== */
+  --hero-mastermind-background: #ffdd81;
+  --hero-mastermind-text-color: #303030;
+
+  /* ===== TYPOGRAPHY - HEADING ===== */
+  --hero-mastermind-heading-font-family: 'Playfair Display', georgia, serif;
+  --hero-mastermind-heading-font-size: 64px;
+  --hero-mastermind-heading-font-weight: 700;
+  --hero-mastermind-heading-font-style: normal;
+  --hero-mastermind-heading-line-height: 1.33;
+  --hero-mastermind-heading-letter-spacing: -0.01em;
+  --hero-mastermind-heading-color: #303030;
+  --hero-mastermind-heading-margin-bottom: 40px;
+
+  /* ===== TYPOGRAPHY - HEADING EMPHASIS ===== */
+  --hero-mastermind-heading-em-font-style: italic;
+
+  /* ===== TYPOGRAPHY - BODY ===== */
+  --hero-mastermind-body-font-family: 'Work Sans', system-ui, sans-serif;
+  --hero-mastermind-body-font-size: 22px;
+  --hero-mastermind-body-font-weight: 400;
+  --hero-mastermind-body-line-height: 1.36;
+  --hero-mastermind-body-color: #303030;
+  --hero-mastermind-body-margin-bottom: 48px;
+
+  /* ===== TYPOGRAPHY - RATING ===== */
+  --hero-mastermind-rating-font-size: 16px;
+  --hero-mastermind-rating-line-height: 1.19;
+  --hero-mastermind-rating-color: #303030;
+  --hero-mastermind-rating-margin-top: 24px;
+
+  /* ===== BUTTONS LAYOUT ===== */
+  --hero-mastermind-button-gap: 20px;
+
+  /* ===== SHARED BUTTON ===== */
+  --hero-mastermind-button-border-radius: 12px;
+  --hero-mastermind-button-padding-y: 18px;
+  --hero-mastermind-button-padding-x: 40px;
+  --hero-mastermind-button-font-family: 'Work Sans', system-ui, sans-serif;
+  --hero-mastermind-button-font-size: 20px;
+  --hero-mastermind-button-font-weight: 400;
+  --hero-mastermind-button-line-height: 1.15;
+
+  /* ===== PRIMARY BUTTON ===== */
+  --hero-mastermind-button-primary-bg: #303030;
+  --hero-mastermind-button-primary-color: #fff;
+  --hero-mastermind-button-primary-border: transparent;
+
+  /* ===== SECONDARY BUTTON ===== */
+  --hero-mastermind-button-secondary-bg: transparent;
+  --hero-mastermind-button-secondary-color: #303030;
+  --hero-mastermind-button-secondary-border: #303030;
+
+  /* ===== IMAGE ===== */
+  --hero-mastermind-image-border-radius: 50px;
+  --hero-mastermind-image-outline-radius: 60px;
+  --hero-mastermind-image-outline-color: #303030;
+  --hero-mastermind-image-outline-offset: 12px;
+
+  /* ===== TRANSITIONS ===== */
+  --hero-mastermind-transition-duration: 200ms;
+  --hero-mastermind-transition-timing: ease;
+}

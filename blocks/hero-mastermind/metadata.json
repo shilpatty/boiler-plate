@@ -1,0 +1,47 @@
+{
+  "variantName": "hero-mastermind",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-03-13T18:00:00.000Z",
+
+  "sourceContext": {
+    "source": "figma",
+    "figmaFileKey": "ZcJekxNbBWXkaFZclAI3lx",
+    "figmaNodeId": "4047:1040",
+    "figmaNodeName": "Hero",
+    "figmaUrl": "https://www.figma.com/design/ZcJekxNbBWXkaFZclAI3lx?node-id=4047-1040"
+  },
+
+  "visualCharacteristics": {
+    "colorScheme": "accent",
+    "density": "spacious",
+    "purpose": "hero",
+    "imagePattern": "large"
+  },
+
+  "contentPattern": {
+    "structure": "heading (italic emphasis) + body + 2 CTAs + rating + side-by-side image",
+    "buttonCount": 2,
+    "imageCount": 1
+  },
+
+  "reuseGuidance": {
+    "suitableFor": [
+      "hero sections",
+      "warm/accent backgrounds",
+      "coaching and community landing pages",
+      "mastermind group promotions"
+    ],
+    "notSuitableFor": [
+      "dark background hero sections",
+      "text-only pages",
+      "tech/SaaS product pages"
+    ]
+  },
+
+  "usage": {
+    "pagesUsing": ["hero-mastermind-demo"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-13T18:00:00.000Z"
+  }
+}
